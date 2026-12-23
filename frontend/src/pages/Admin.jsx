@@ -111,9 +111,9 @@ function AdminDashboard() {
             <table className="w-full text-left">
               <thead className="bg-slate-100">
                 <tr>
-                  <th className="p-3">Name</th>
-                  <th className="p-3">Email</th>
-                  <th className="p-3">Role</th>
+                  <th className="p-3 w-[25%]">Name</th>
+                  <th className="p-3 w-[50%]">Email</th>
+                  <th className="p-3 w-[25%]">Role</th>
                 </tr>
               </thead>
 
