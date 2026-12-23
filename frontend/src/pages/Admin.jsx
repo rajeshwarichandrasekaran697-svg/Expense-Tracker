@@ -112,7 +112,7 @@ function AdminDashboard() {
               <thead className="bg-slate-100">
                 <tr>
                   <th className="p-3 w-[25%]">Name</th>
-                  <th className="p-3 w-[50%]">Email</th>
+                  <th className="p-3 w-[50%] text-center">Email</th>
                   <th className="p-3 w-[25%]">Role</th>
                 </tr>
               </thead>
