@@ -121,7 +121,7 @@ function AdminDashboard() {
                 {users.map((user) => (
                   <tr key={user._id} className="border-b">
                     <td className="p-3">{user.name}</td>
-                    <td className="p-3">{user.email}</td>
+                    <td className="p-3 text-center">{user.email}</td>
                     <td className="p-3">{user.role}</td>
                   </tr>
                 ))}
