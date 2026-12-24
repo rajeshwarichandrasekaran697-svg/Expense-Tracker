@@ -108,12 +108,18 @@ function AdminDashboard() {
           <h2 className="text-xl font-bold mb-5">Registered Users</h2>
 
           <div className="overflow-x-auto">
-            <table className="w-full text-left">
+            <table className="w-full table-fixed text-left">
+              <colgroup>
+                <col className="w-[25%]" />
+                <col className="w-[50%]" />
+                <col className="w-[25%]" />
+              </colgroup>
+
               <thead className="bg-slate-100">
                 <tr>
-                  <th className="p-3 w-[25%]">Name</th>
-                  <th className="p-3 w-[50%] text-center">Email</th>
-                  <th className="p-3 w-[25%]">Role</th>
+                  <th className="p-3">Name</th>
+                  <th className="p-3 text-center">Email</th>
+                  <th className="p-3">Role</th>
                 </tr>
               </thead>
 
@@ -121,7 +127,7 @@ function AdminDashboard() {
                 {users.map((user) => (
                   <tr key={user._id} className="border-b">
                     <td className="p-3">{user.name}</td>
-                    <td className="p-3 text-center">{user.email}</td>
+                    <td className="p-3 text-center break-all">{user.email}</td>
                     <td className="p-3">{user.role}</td>
                   </tr>
                 ))}
